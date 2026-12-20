@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#ffffff"/>
+  <rect x="110" y="35" width="680" height="550" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="155" y="92" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#111827">AI Video Detector</text>
+  <text x="155" y="121" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">Detect AI-generated and deepfake videos using VideoMAE.</text>
+  <rect x="155" y="155" width="590" height="80" rx="6" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="175" y="188" font-family="Arial, sans-serif" font-size="16" fill="#111827">Upload a video file</text>
+  <rect x="175" y="199" width="280" height="25" rx="3" fill="#ffffff" stroke="#9ca3af"/>
+  <text x="185" y="217" font-family="Arial, sans-serif" font-size="13" fill="#4b5563">Choose File</text>
+  <rect x="155" y="260" width="590" height="105" rx="6" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="180" y="304" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#166534">REAL</text>
+  <text x="180" y="335" font-family="Arial, sans-serif" font-size="17" fill="#166534">Confidence: 98.4%</text>
+  <text x="155" y="410" font-family="Arial, sans-serif" font-size="18" fill="#111827">Fake probability: 1.6%</text>
+  <rect x="155" y="425" width="590" height="14" rx="7" fill="#e5e7eb"/>
+  <rect x="155" y="425" width="9" height="14" rx="7" fill="#ef4444"/>
+  <text x="155" y="485" font-family="Arial, sans-serif" font-size="14" fill="#6b7280">VideoMAE | 4 clips | mean softmax aggregation</text>
+  <text x="155" y="535" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Example interface illustration</text>
+</svg>

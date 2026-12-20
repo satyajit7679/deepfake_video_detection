@@ -1,0 +1,4 @@
+FaceForensics++ split leakage audit
+Grouping rule: ffpp_source_v2
+Overlapping source IDs: 0
+No source identities overlap between splits.
